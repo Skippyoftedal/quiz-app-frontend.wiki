@@ -50,7 +50,11 @@ To run the program, these programs needs to on you device.
    ```sh
    git clone git@github.com:Skippyoftedal/quiz-app-frontend.git
    ```
-   
+2. Navigate to the project structure with this command
+   ```sh
+   cd quiz-app-frontend
+   ```
+  
 2. Install all dependencies
    ```sh
    npm install
