@@ -70,9 +70,16 @@ To run the program, these programs needs to on you device.
       npm run build
       ```
 
+### Test users
+Admin user:
+ - Username: Admin
+ - Password: Password
+
+
 ## Test
 
 ### Run End-to-End Tests with [Cypress](https://www.cypress.io/)
+
 
 ```sh
 npm run test:e2e:dev
